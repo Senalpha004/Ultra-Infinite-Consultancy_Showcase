@@ -38,6 +38,8 @@ The frontend uses React Router, React Icons and Framer Motion. The backend defin
 
 ## Status and ownership
 
-Evidence comes from local WebKitGTK runs of the archived frontend. Physical-device behaviour, live deployment, database writes and email delivery remain unverified. The company name, branding and website content are attributed to Ultra Infinite Consultancy Pty Ltd. This private review copy requires company approval before public sharing.
+Evidence comes from local WebKitGTK runs of the archived frontend. Physical-device behaviour, live deployment, database writes and email delivery remain unverified.
+
+The company name, branding and website content belong to Ultra Infinite Consultancy Pty Ltd. This documentation-only showcase is shared with company permission. The original source code remains private.
 
 Senethma Hewavitharana · Software Engineering Intern
